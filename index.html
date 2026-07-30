@@ -1,1 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlavimCell</title>
 
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f5f5f5;
+}
+
+header{
+background:#d60000;
+color:#fff;
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.banner{
+background:#111;
+color:#fff;
+text-align:center;
+padding:60px 20px;
+}
+
+.banner h1{
+font-size:38px;
+}
+
+.botao{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#d60000;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.produtos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.preco{
+color:#d60000;
+font-size:24px;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+FlavimCell
+</header>
+
+<section class="banner">
+<h1>Sua loja de celulares</h1>
+
+<p>iPhone • Xiaomi • Samsung • Assistência Técnica</p>
+
+<a class="botao" href="https://wa.me/5589999216416">
+Fale no WhatsApp
+</a>
+
+</section>
+
+<section class="produtos">
+
+<div class="card">
+<h2>iPhone</h2>
+<p class="preco">Consulte</p>
+</div>
+
+<div class="card">
+<h2>Samsung</h2>
+<p class="preco">Consulte</p>
+</div>
+
+<div class="card">
+<h2>Xiaomi</h2>
+<p class="preco">Consulte</p>
+</div>
+
+</section>
+
+<footer>
+
+© 2026 FlavimCell
+
+</footer>
+
+</body>
+</html>
